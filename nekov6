@@ -1129,7 +1129,7 @@ ZT=false
 
 local agresive = false
 Target = Vector3.new()
-Character= workspace["(C) Uhhhhhh V1.0.5 BETA"]
+Character= workspace["(C) Uhhhhhh V1.0.9 BETA"]
 Torso = Character.Torso
 Head = Character.Head
 Humanoid = Character.Humanoid
