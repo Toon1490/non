@@ -1296,7 +1296,7 @@ Frame_Speed = 1 / 30
 ArtificialHB = Instance.new("BindableEvent", script)
 ArtificialHB.Name = "ArtificialHB"
 
-script:WaitForChild("ArtificialHB")
+--script:WaitForChild("ArtificialHB")
 
 frame = Frame_Speed
 tf = 0
